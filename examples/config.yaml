@@ -1,0 +1,26 @@
+# Repo with NixOS flake configs
+repo_url: "ssh://git@github.com/hanapedia/nixos-config.git"
+branch: "main"
+
+# Working directory where the repo is cloned
+workdir: "/var/lib/nixgitops/repo"
+
+# How often to poll (periodic run)
+poll_interval: "2m"
+
+# Host configuration name in flake.nix (defaults to system hostname if empty)
+# host: "my-host"
+
+# Use sudo for nixos-rebuild
+sudo: true
+
+# Timeouts for build/switch phases
+build_timeout: "30m"
+switch_timeout: "10m"
+
+# Optional extra environment variables
+# extra_env:
+#   NIX_CONFIG: "experimental-features = nix-command flakes"
+
+# HTTP server for immediate sync (bind only to localhost here)
+http_listen: "127.0.0.1:8080"
