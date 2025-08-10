@@ -3,7 +3,7 @@ repo_url: "ssh://git@github.com/hanapedia/nixos-config.git"
 branch: "main"
 
 # Working directory where the repo is cloned
-workdir: "/var/lib/nixgitops/repo"
+workdir: "/home/hanapedia/code/src/github.com/hanapedia/nixos-config"
 
 # How often to poll (periodic run)
 poll_interval: "2m"
